@@ -1,7 +1,7 @@
 const runtimeConfig = globalThis.LUCID_COACH_CONFIG || {};
 
 export const API_BASE_URL = String(
-  runtimeConfig.apiBaseUrl || "https://lucid-chzzk-auth-yhfg.onrender.com",
+  runtimeConfig.apiBaseUrl || "https://soopck.lucidgame.kr",
 ).replace(/\/$/, "");
 export const ADMIN_TOKEN_KEY = "coach-admin-token";
 export const THEME_KEY = "coach-theme";
